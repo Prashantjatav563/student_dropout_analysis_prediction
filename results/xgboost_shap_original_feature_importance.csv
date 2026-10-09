@@ -1,0 +1,31 @@
+original_feature,mean_abs_shap
+Curricular units 1st sem (approved),1.3040444
+Tuition fees up to date,0.53984874
+Course,0.5281765
+Age at enrollment,0.37312332
+Curricular units 1st sem (grade),0.3207496
+Curricular units 1st sem (enrolled),0.29662758
+Father's occupation,0.2692392
+Mother's occupation,0.22429243
+Application mode,0.21372993
+Mother's qualification,0.20704643
+Unemployment rate,0.19702822
+Gender,0.18855011
+Scholarship holder,0.17988572
+Admission grade,0.15324497
+Curricular units 1st sem (evaluations),0.15101345
+Debtor,0.12657624
+Curricular units 1st sem (credited),0.11874839
+Father's qualification,0.116254
+Previous qualification (grade),0.11200988
+Displaced,0.11020723
+Application order,0.10833612
+GDP,0.09887128
+Inflation rate,0.049517028
+Marital status,0.046426777
+Curricular units 1st sem (without evaluations),0.03141344
+Previous qualification,0.025411654
+Daytime/evening attendance	,0.014567299
+Nacionality,0.0039812257
+International,0.0020615058
+Educational special needs,0.00046132816

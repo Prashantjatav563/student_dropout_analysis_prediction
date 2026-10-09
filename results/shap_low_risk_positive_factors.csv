@@ -1,0 +1,11 @@
+processed_feature,shap_value
+categorical__Application mode_17,0.10337677
+categorical__Application order_3,0.097283885
+categorical__Application order_1,0.042114288
+numerical__Curricular units 1st sem (enrolled),0.04174395
+categorical__Application mode_1,0.041338976
+categorical__Course_9238,0.04004536
+categorical__Mother's occupation_9,0.039162435
+categorical__Course_171,0.032912187
+categorical__Application mode_43,0.030059915
+categorical__Course_9003,0.027131705

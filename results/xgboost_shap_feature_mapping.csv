@@ -1,0 +1,245 @@
+processed_feature,original_feature,mean_abs_shap
+categorical__Marital status_1,Marital status,0.036217652
+categorical__Marital status_2,Marital status,0.0011313297
+categorical__Marital status_3,Marital status,0.0
+categorical__Marital status_4,Marital status,0.009077795
+categorical__Marital status_5,Marital status,0.0
+categorical__Marital status_6,Marital status,0.0
+categorical__Application mode_1,Application mode,0.051511366
+categorical__Application mode_2,Application mode,0.0
+categorical__Application mode_5,Application mode,0.0
+categorical__Application mode_7,Application mode,0.010383632
+categorical__Application mode_10,Application mode,0.0
+categorical__Application mode_15,Application mode,0.0016444884
+categorical__Application mode_16,Application mode,0.0005787461
+categorical__Application mode_17,Application mode,0.052253045
+categorical__Application mode_18,Application mode,0.014867846
+categorical__Application mode_26,Application mode,0.0
+categorical__Application mode_27,Application mode,0.0
+categorical__Application mode_39,Application mode,0.01331347
+categorical__Application mode_42,Application mode,0.001754709
+categorical__Application mode_43,Application mode,0.04328022
+categorical__Application mode_44,Application mode,0.018842874
+categorical__Application mode_51,Application mode,0.0052995305
+categorical__Application mode_53,Application mode,0.0
+categorical__Application mode_57,Application mode,0.0
+categorical__Application order_0,Application order,0.0
+categorical__Application order_1,Application order,0.053575628
+categorical__Application order_2,Application order,0.016023617
+categorical__Application order_3,Application order,0.014897442
+categorical__Application order_4,Application order,0.0073531377
+categorical__Application order_5,Application order,0.0050647
+categorical__Application order_6,Application order,0.011421596
+categorical__Application order_9,Application order,0.0
+categorical__Course_33,Course,0.0
+categorical__Course_171,Course,0.07932951
+categorical__Course_8014,Course,0.02966298
+categorical__Course_9003,Course,0.045755815
+categorical__Course_9070,Course,0.012464496
+categorical__Course_9085,Course,0.023270523
+categorical__Course_9119,Course,0.0091009205
+categorical__Course_9130,Course,0.04789005
+categorical__Course_9147,Course,0.010491464
+categorical__Course_9238,Course,0.06441928
+categorical__Course_9254,Course,0.0429726
+categorical__Course_9500,Course,0.025887158
+categorical__Course_9556,Course,0.0060357563
+categorical__Course_9670,Course,0.012307729
+categorical__Course_9773,Course,0.020817073
+categorical__Course_9853,Course,0.08693166
+categorical__Course_9991,Course,0.010839449
+categorical__Daytime/evening attendance	_0,Daytime/evening attendance	,0.009566505
+categorical__Daytime/evening attendance	_1,Daytime/evening attendance	,0.0050007934
+categorical__Previous qualification_1,Previous qualification,0.009408575
+categorical__Previous qualification_2,Previous qualification,0.00024058315
+categorical__Previous qualification_3,Previous qualification,0.0020643396
+categorical__Previous qualification_4,Previous qualification,0.00019713283
+categorical__Previous qualification_5,Previous qualification,0.0
+categorical__Previous qualification_6,Previous qualification,0.0
+categorical__Previous qualification_9,Previous qualification,0.0
+categorical__Previous qualification_10,Previous qualification,0.0
+categorical__Previous qualification_12,Previous qualification,0.005083684
+categorical__Previous qualification_15,Previous qualification,0.0
+categorical__Previous qualification_19,Previous qualification,0.00061187433
+categorical__Previous qualification_38,Previous qualification,0.0
+categorical__Previous qualification_39,Previous qualification,0.007805465
+categorical__Previous qualification_40,Previous qualification,0.0
+categorical__Previous qualification_42,Previous qualification,0.0
+categorical__Previous qualification_43,Previous qualification,0.0
+categorical__Nacionality_1,Nacionality,0.0021519233
+categorical__Nacionality_2,Nacionality,0.0
+categorical__Nacionality_6,Nacionality,0.0
+categorical__Nacionality_11,Nacionality,0.0
+categorical__Nacionality_13,Nacionality,0.0
+categorical__Nacionality_14,Nacionality,0.0
+categorical__Nacionality_17,Nacionality,0.0
+categorical__Nacionality_21,Nacionality,0.0
+categorical__Nacionality_22,Nacionality,0.0
+categorical__Nacionality_24,Nacionality,0.0
+categorical__Nacionality_25,Nacionality,0.0
+categorical__Nacionality_26,Nacionality,0.0003653155
+categorical__Nacionality_41,Nacionality,0.001463987
+categorical__Nacionality_62,Nacionality,0.0
+categorical__Nacionality_100,Nacionality,0.0
+categorical__Nacionality_101,Nacionality,0.0
+categorical__Nacionality_103,Nacionality,0.0
+categorical__Nacionality_105,Nacionality,0.0
+categorical__Nacionality_109,Nacionality,0.0
+categorical__Mother's qualification_1,Mother's qualification,0.013248877
+categorical__Mother's qualification_2,Mother's qualification,0.0014073189
+categorical__Mother's qualification_3,Mother's qualification,0.010812924
+categorical__Mother's qualification_4,Mother's qualification,0.010857715
+categorical__Mother's qualification_5,Mother's qualification,0.0
+categorical__Mother's qualification_6,Mother's qualification,0.0
+categorical__Mother's qualification_9,Mother's qualification,0.0
+categorical__Mother's qualification_10,Mother's qualification,0.0
+categorical__Mother's qualification_11,Mother's qualification,0.0
+categorical__Mother's qualification_12,Mother's qualification,0.013292218
+categorical__Mother's qualification_14,Mother's qualification,0.0
+categorical__Mother's qualification_19,Mother's qualification,0.07453463
+categorical__Mother's qualification_22,Mother's qualification,0.0
+categorical__Mother's qualification_26,Mother's qualification,0.0
+categorical__Mother's qualification_29,Mother's qualification,0.0
+categorical__Mother's qualification_30,Mother's qualification,0.0
+categorical__Mother's qualification_34,Mother's qualification,0.046257377
+categorical__Mother's qualification_35,Mother's qualification,0.0
+categorical__Mother's qualification_36,Mother's qualification,0.0
+categorical__Mother's qualification_37,Mother's qualification,0.027674321
+categorical__Mother's qualification_38,Mother's qualification,0.008961057
+categorical__Mother's qualification_39,Mother's qualification,0.0
+categorical__Mother's qualification_40,Mother's qualification,0.0
+categorical__Mother's qualification_41,Mother's qualification,0.0
+categorical__Mother's qualification_42,Mother's qualification,0.0
+categorical__Mother's qualification_43,Mother's qualification,0.0
+categorical__Mother's qualification_44,Mother's qualification,0.0
+categorical__Father's qualification_1,Father's qualification,0.017257562
+categorical__Father's qualification_2,Father's qualification,0.006448292
+categorical__Father's qualification_3,Father's qualification,0.0050007785
+categorical__Father's qualification_4,Father's qualification,0.0013151639
+categorical__Father's qualification_5,Father's qualification,0.0
+categorical__Father's qualification_6,Father's qualification,0.0
+categorical__Father's qualification_9,Father's qualification,0.0
+categorical__Father's qualification_10,Father's qualification,0.0
+categorical__Father's qualification_11,Father's qualification,0.0
+categorical__Father's qualification_12,Father's qualification,0.0
+categorical__Father's qualification_14,Father's qualification,0.0
+categorical__Father's qualification_19,Father's qualification,0.028693093
+categorical__Father's qualification_20,Father's qualification,0.0
+categorical__Father's qualification_22,Father's qualification,0.0
+categorical__Father's qualification_25,Father's qualification,0.0
+categorical__Father's qualification_26,Father's qualification,0.0
+categorical__Father's qualification_27,Father's qualification,0.0
+categorical__Father's qualification_29,Father's qualification,0.0
+categorical__Father's qualification_30,Father's qualification,0.0
+categorical__Father's qualification_31,Father's qualification,0.0
+categorical__Father's qualification_33,Father's qualification,0.0
+categorical__Father's qualification_34,Father's qualification,0.015939226
+categorical__Father's qualification_35,Father's qualification,0.0
+categorical__Father's qualification_36,Father's qualification,0.0
+categorical__Father's qualification_37,Father's qualification,0.014303054
+categorical__Father's qualification_38,Father's qualification,0.02557714
+categorical__Father's qualification_39,Father's qualification,0.0017196954
+categorical__Father's qualification_40,Father's qualification,0.0
+categorical__Father's qualification_41,Father's qualification,0.0
+categorical__Father's qualification_43,Father's qualification,0.0
+categorical__Father's qualification_44,Father's qualification,0.0
+categorical__Mother's occupation_0,Mother's occupation,0.062640585
+categorical__Mother's occupation_1,Mother's occupation,0.0008112091
+categorical__Mother's occupation_2,Mother's occupation,0.010829072
+categorical__Mother's occupation_3,Mother's occupation,0.010677174
+categorical__Mother's occupation_4,Mother's occupation,0.0132172825
+categorical__Mother's occupation_5,Mother's occupation,0.026768237
+categorical__Mother's occupation_6,Mother's occupation,0.0011798908
+categorical__Mother's occupation_7,Mother's occupation,0.006983253
+categorical__Mother's occupation_8,Mother's occupation,0.008291363
+categorical__Mother's occupation_9,Mother's occupation,0.059195418
+categorical__Mother's occupation_10,Mother's occupation,0.0
+categorical__Mother's occupation_90,Mother's occupation,0.00924074
+categorical__Mother's occupation_99,Mother's occupation,0.0
+categorical__Mother's occupation_122,Mother's occupation,0.0
+categorical__Mother's occupation_123,Mother's occupation,0.0
+categorical__Mother's occupation_125,Mother's occupation,0.0
+categorical__Mother's occupation_131,Mother's occupation,0.0
+categorical__Mother's occupation_132,Mother's occupation,0.0
+categorical__Mother's occupation_134,Mother's occupation,0.0
+categorical__Mother's occupation_141,Mother's occupation,0.0
+categorical__Mother's occupation_143,Mother's occupation,0.0
+categorical__Mother's occupation_144,Mother's occupation,0.0
+categorical__Mother's occupation_151,Mother's occupation,0.0
+categorical__Mother's occupation_152,Mother's occupation,0.0
+categorical__Mother's occupation_153,Mother's occupation,0.0
+categorical__Mother's occupation_171,Mother's occupation,0.0
+categorical__Mother's occupation_175,Mother's occupation,0.0
+categorical__Mother's occupation_191,Mother's occupation,0.014252699
+categorical__Mother's occupation_192,Mother's occupation,0.0
+categorical__Mother's occupation_193,Mother's occupation,0.0
+categorical__Mother's occupation_194,Mother's occupation,0.00020549558
+categorical__Father's occupation_0,Father's occupation,0.0032723595
+categorical__Father's occupation_1,Father's occupation,0.010904279
+categorical__Father's occupation_2,Father's occupation,0.005293744
+categorical__Father's occupation_3,Father's occupation,0.0231041
+categorical__Father's occupation_4,Father's occupation,0.03847209
+categorical__Father's occupation_5,Father's occupation,0.030625777
+categorical__Father's occupation_6,Father's occupation,0.03083068
+categorical__Father's occupation_7,Father's occupation,0.006698185
+categorical__Father's occupation_8,Father's occupation,0.005884842
+categorical__Father's occupation_9,Father's occupation,0.081274725
+categorical__Father's occupation_10,Father's occupation,0.016515529
+categorical__Father's occupation_90,Father's occupation,0.014446109
+categorical__Father's occupation_99,Father's occupation,0.0
+categorical__Father's occupation_101,Father's occupation,0.0
+categorical__Father's occupation_102,Father's occupation,0.0
+categorical__Father's occupation_103,Father's occupation,0.0
+categorical__Father's occupation_112,Father's occupation,0.0
+categorical__Father's occupation_121,Father's occupation,0.0
+categorical__Father's occupation_122,Father's occupation,0.0
+categorical__Father's occupation_123,Father's occupation,0.0
+categorical__Father's occupation_124,Father's occupation,0.0
+categorical__Father's occupation_131,Father's occupation,0.0
+categorical__Father's occupation_132,Father's occupation,0.0
+categorical__Father's occupation_134,Father's occupation,0.0
+categorical__Father's occupation_135,Father's occupation,0.0
+categorical__Father's occupation_143,Father's occupation,0.0
+categorical__Father's occupation_144,Father's occupation,0.0
+categorical__Father's occupation_151,Father's occupation,0.0
+categorical__Father's occupation_152,Father's occupation,0.0
+categorical__Father's occupation_154,Father's occupation,0.0
+categorical__Father's occupation_161,Father's occupation,0.0
+categorical__Father's occupation_163,Father's occupation,0.0
+categorical__Father's occupation_171,Father's occupation,0.0
+categorical__Father's occupation_172,Father's occupation,0.0
+categorical__Father's occupation_174,Father's occupation,0.0
+categorical__Father's occupation_175,Father's occupation,0.0
+categorical__Father's occupation_181,Father's occupation,0.0
+categorical__Father's occupation_182,Father's occupation,0.0
+categorical__Father's occupation_183,Father's occupation,0.0
+categorical__Father's occupation_192,Father's occupation,0.0
+categorical__Father's occupation_193,Father's occupation,0.0019167669
+categorical__Father's occupation_194,Father's occupation,0.0
+categorical__Father's occupation_195,Father's occupation,0.0
+categorical__Displaced_0,Displaced,0.08479536
+categorical__Displaced_1,Displaced,0.025411863
+categorical__Educational special needs_0,Educational special needs,0.00046132816
+categorical__Educational special needs_1,Educational special needs,0.0
+categorical__Debtor_0,Debtor,0.111941546
+categorical__Debtor_1,Debtor,0.014634696
+categorical__Tuition fees up to date_0,Tuition fees up to date,0.4218109
+categorical__Tuition fees up to date_1,Tuition fees up to date,0.118037835
+categorical__Gender_0,Gender,0.15171401
+categorical__Gender_1,Gender,0.036836106
+categorical__Scholarship holder_0,Scholarship holder,0.15320553
+categorical__Scholarship holder_1,Scholarship holder,0.02668019
+categorical__International_0,International,0.0020615058
+categorical__International_1,International,0.0
+numerical__Previous qualification (grade),Previous qualification (grade),0.11200988
+numerical__Admission grade,Admission grade,0.15324497
+numerical__Age at enrollment,Age at enrollment,0.37312332
+numerical__Unemployment rate,Unemployment rate,0.19702822
+numerical__Inflation rate,Inflation rate,0.049517028
+numerical__GDP,GDP,0.09887128
+numerical__Curricular units 1st sem (credited),Curricular units 1st sem (credited),0.11874839
+numerical__Curricular units 1st sem (enrolled),Curricular units 1st sem (enrolled),0.29662758
+numerical__Curricular units 1st sem (evaluations),Curricular units 1st sem (evaluations),0.15101345
+numerical__Curricular units 1st sem (approved),Curricular units 1st sem (approved),1.3040444
+numerical__Curricular units 1st sem (grade),Curricular units 1st sem (grade),0.3207496
+numerical__Curricular units 1st sem (without evaluations),Curricular units 1st sem (without evaluations),0.03141344

@@ -1,0 +1,11 @@
+processed_feature,shap_value
+numerical__Inflation rate,-0.21313925
+numerical__Curricular units 1st sem (evaluations),-0.1433168
+numerical__Unemployment rate,-0.11928219
+categorical__Marital status_1,-0.05422891
+categorical__Course_9853,-0.03382749
+categorical__Displaced_0,-0.025134416
+categorical__Father's occupation_9,-0.02244379
+categorical__Application mode_17,-0.021170856
+numerical__Curricular units 1st sem (credited),-0.01905025
+categorical__Previous qualification_1,-0.015221701

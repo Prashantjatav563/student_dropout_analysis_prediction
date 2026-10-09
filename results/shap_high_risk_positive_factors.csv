@@ -1,0 +1,11 @@
+processed_feature,shap_value
+categorical__Tuition fees up to date_0,1.6247628
+numerical__Curricular units 1st sem (approved),1.5376977
+numerical__Age at enrollment,0.96086836
+categorical__Mother's occupation_0,0.67529637
+categorical__Mother's qualification_34,0.5483129
+categorical__Tuition fees up to date_1,0.42747635
+numerical__Curricular units 1st sem (grade),0.30294394
+categorical__Course_9254,0.2723283
+numerical__Previous qualification (grade),0.18994197
+numerical__Curricular units 1st sem (enrolled),0.18797894

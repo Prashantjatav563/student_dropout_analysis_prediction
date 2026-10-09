@@ -1,0 +1,11 @@
+processed_feature,shap_value
+numerical__Curricular units 1st sem (approved),-1.7382203
+categorical__Father's occupation_6,-0.5023301
+categorical__Scholarship holder_0,-0.4475021
+numerical__Curricular units 1st sem (grade),-0.34222668
+numerical__Admission grade,-0.26275283
+categorical__Tuition fees up to date_0,-0.24020424
+numerical__Age at enrollment,-0.22794443
+categorical__Mother's qualification_19,-0.19407801
+categorical__Course_9500,-0.14485005
+numerical__Unemployment rate,-0.10773132
